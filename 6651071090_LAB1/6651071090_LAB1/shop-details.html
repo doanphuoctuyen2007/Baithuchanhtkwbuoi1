@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chi tiết món · Tuyên bán banhmi's</title><link rel="stylesheet" href="Styles/store.css">
+<script src="Scripts/data.js" defer></script><script src="Scripts/store.js" defer></script><script src="Scripts/interface.js" defer></script>
+</head><body data-page="shop-details">
+<header><div class="bar"><a class="brand" href="index.html">Tuyên bán banhmi's</a><nav aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a aria-current="page" href="shop-grid.html">Thực đơn</a><a href="blog.html">Chuyện bếp</a><a href="contact.html">Liên hệ</a></nav><div class="header-tools">
+<button type="button" id="account-button" class="account-button">Đăng nhập</button>
+<select id="language" aria-label="Ngôn ngữ"><option value="vi">Vietnamese</option><option value="en">English</option></select><a class="bag" href="shoping-cart.html">Giỏ <b id="count">0</b></a></div></div></header><dialog id="account-dialog" aria-labelledby="account-title">
+  <button type="button" id="close-account" aria-label="Đóng">×</button>
+  <h2 id="account-title">Đăng nhập</h2>
+  <form id="signin" class="form">
+    <p class="meta">Tài khoản dùng thử cho bài LAB</p>
+    <p class="demo-credentials">demo@example.com · Banhmi123</p>
+    <label>Email<input type="email" name="email" required autocomplete="username"></label>
+    <label>Mật khẩu<input type="password" name="password" required autocomplete="current-password"></label>
+    <p id="account-error" role="alert"></p>
+    <button>Đăng nhập</button>
+  </form>
+  <div id="signed-in" hidden><p>Đã đăng nhập bằng tài khoản dùng thử.</p><button type="button" id="signout">Đăng xuất</button></div>
+</dialog>
+<main id="main"></main><p id="toast" role="status"></p>
+<footer class="site-footer"><div class="foot-id"><a class="brand" href="index.html">Tuyên bán banhmi's</a><small>MSSV 6651071090 · Đồ án Thiết kế Web</small></div><div><a class="foot-heading" href="contact.html">Liên hệ tiệm</a><address class="shop-contact">
+  <div><span>Email</span><a href="mailto:doanphuoctuyen2007@gmail.com">doanphuoctuyen2007@gmail.com</a></div>
+  <div><span>Điện thoại</span><a href="tel:0943962759">0943962759</a></div>
+  <div><span>Địa chỉ</span><a href="https://www.google.com/maps/search/?api=1&amp;query=451+L%C3%AA+V%C4%83n+Vi%E1%BB%87t%2C+ph%C6%B0%E1%BB%9Dng+T%C4%83ng+Nh%C6%A1n+Ph%C3%BA%2C+TP.HCM">451 Lê Văn Việt, phường Tăng Nhơn Phú, TP.HCM</a></div>
+</address></div></footer>
+</body></html>
